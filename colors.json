@@ -1,0 +1,50 @@
+{
+    "LRU": {
+        "color": "#ffffff",
+        "edgecolor": "#000000"
+    },
+    "PLRU": {
+        "color": "#7B2CBF",
+        "edgecolor": "#000000"
+    },
+    "SRRIP": {
+        "color": "#44AA99",
+        "edgecolor": "#000000"
+    },
+    "NRU": {
+        "color": "#117733",
+        "edgecolor": "#000000"
+    },
+    "DRRIP": {
+        "color": "#6699CC",
+        "edgecolor": "#000000"
+    },
+    "LFU-Shift": {
+        "color": "#DDCC77",
+        "edgecolor": "#000000"
+    },
+    "CoFre": {
+        "color": "#000000",
+        "edgecolor": "#000000"
+    },
+    "CoFre_Coor": {
+        "color": "#AA4499",
+        "edgecolor": "#000000"
+    },
+    "CoFre_AB": {
+        "color": "#882255",
+        "edgecolor": "#000000"
+    },
+    "Thermometer (Init Profile)": {
+        "color": "#FFD700",
+        "edgecolor": "#000000"
+    },
+    "Thermometer (Mid Profile)": {
+        "color": "#FF8C00",
+        "edgecolor": "#000000"
+    },
+    "Thermometer (Full Profile)": {
+        "color": "#E53935",
+        "edgecolor": "#000000"
+    }
+}

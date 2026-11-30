@@ -1,0 +1,10 @@
+.git
+bin
+results
+generated_configs
+compilation.log
+*.sif
+*.tar
+**/__pycache__
+**/*.o
+**/*.d
