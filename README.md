@@ -91,7 +91,6 @@ them, run `./run.sh MODE --step report`.
 
 The 785 traces are server traces from the first Championship Value Prediction
 (CVP-1), converted to ChampSim with the converter of *Rebasing
-Microarchitectural Research with Industry Traces* (IISWC 2023) and published
-with the authorization of its authors
+Microarchitectural Research with Industry Traces* (IISWC 2023)
 ([10.5281/zenodo.10199624](https://doi.org/10.5281/zenodo.10199624),
 [10.5281/zenodo.8269409](https://doi.org/10.5281/zenodo.8269409)).
