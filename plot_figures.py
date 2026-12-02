@@ -183,7 +183,8 @@ def save_figure(figure, output_dir, stem):
         output = output_dir / f"{stem}.{extension}"
         figure.savefig(output, dpi=STYLE["output_dpi"], bbox_inches="tight")
         if extension == "pdf":
-            subprocess.run(["pdfcrop", str(output), str(output)], check=True, capture_output=True)
+            # pdfcrop writes temporary files to the current directory, which may be read-only in the container.
+            subprocess.run(["pdfcrop", output.name, output.name], cwd=output_dir, check=True, capture_output=True)
     plt.close(figure)
 
 

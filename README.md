@@ -17,9 +17,10 @@ Apptainer if it is installed, otherwise Docker (Ubuntu 24.04; add
 `DOCKER_BASE=debian` for Debian trixie-slim).
 
 **If you set nothing, `run.sh` uses all the CPUs of the machine.** To use
-fewer, add `JOBS`, e.g. `./run.sh basic JOBS=8`. A simulation takes about 12
-minutes on one CPU, so `basic` takes about 4 days on 12 CPUs. If the run is
-interrupted, run the same command again: finished simulations are skipped.
+fewer, add `JOBS`, e.g. `./run.sh basic JOBS=8`. A simulation takes between 5
+and 12 minutes on one CPU, so `basic` takes between 2 and 4 days on 12 CPUs,
+depending on the machine (the CPU hours below are for the slowest case). If the
+run is interrupted, run the same command again: finished simulations are skipped.
 
 ## Modes
 
