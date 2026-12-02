@@ -18,17 +18,16 @@ Apptainer if it is installed, otherwise Docker (Ubuntu 24.04; add
 
 **If you set nothing, `run.sh` uses all the CPUs of the machine.** To use
 fewer, add `JOBS`, e.g. `./run.sh basic JOBS=12`. With 12 jobs, `basic` takes
-about 40 hours; slower machines need more time (the CPU hours below are from a
-slower one). If the run is interrupted, run the same command again: finished
-simulations are skipped.
+about 40 hours; slower machines need more time. If the run is interrupted, run
+the same command again: finished simulations are skipped.
 
 ## Modes
 
-| Mode       | Figures              | Simulations | CPU hours |
-|------------|----------------------|------------:|----------:|
-| `basic`    | 6                    |       6,280 |    ~1,200 |
-| `extended` | 6, 9 and 13          |      10,205 |    ~2,000 |
-| `full`     | 6, 9, 10, 12 and 13  |      52,595 |   ~10,000 |
+| Mode       | Figures              | Simulations |
+|------------|----------------------|------------:|
+| `basic`    | 6                    |       6,280 |
+| `extended` | 6, 9 and 13          |      10,205 |
+| `full`     | 6, 9, 10, 12 and 13  |      52,595 |
 
 `full` is meant for a [SLURM cluster](#on-a-slurm-cluster). Each of the 785
 traces is simulated with a 10M-instruction warmup followed by at most 90M
